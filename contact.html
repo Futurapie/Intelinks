@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact - INTELINK</title>
+
+<link rel="stylesheet" href="contact.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Oswald:ital,wght@1,700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= HERO ================= -->
+
+<section class="ib-hero">
+
+  <div class="ib-grid"></div>
+
+  <div class="ib-hero-bg" id="heroBg"></div>
+
+  <div class="ib-badge">
+    <span class="ib-badge-dot"></span>
+    CONNECTING
+  </div>
+
+  <div class="ib-hero-inner">
+
+    <span class="ib-kicker">
+      // CONTACT PROTOCOL
+    </span>
+
+    <h1 class="ib-headline">
+      SEND THE<br>
+      <span>SIGNAL.</span>
+    </h1>
+
+    <p class="ib-sub">
+      Every brand gives one off. We're built to catch it. take your sweet time.
+    </p>
+
+  </div>
+
+  <div class="ib-hero-tick">
+    01 — INITIATE
+  </div>
+
+</section>
+
+
+<!-- ================= FORM SECTION ================= -->
+
+<section class="infear-form-section">
+
+  <div class="scanlines"></div>
+
+  <div class="infear-form-container" id="formCard">
+
+    <form
+      id="campaignForm"
+      action="https://formspree.io/f/xkolrjdr"
+      method="POST"
+      novalidate
+    >
+
+      <!-- FIRST NAME -->
+
+      <div class="threat-field">
+
+        <div class="threat-field-header">
+
+          <span class="threat-number">01</span>
+
+          <label for="first_name">
+            FIRST NAME
+          </label>
+
+        </div>
+
+        <input
+          type="text"
+          id="first_name"
+          name="first_name"
+          placeholder="Alex"
+          required
+          autocomplete="given-name"
+          class="threat-input"
+        >
+
+      </div>
+
+
+      <!-- BRAND -->
+
+      <div class="threat-field">
+
+        <div class="threat-field-header">
+
+          <span class="threat-number">02</span>
+
+          <label for="brand">
+            BRAND YOU WORK FOR
+          </label>
+
+        </div>
+
+        <input
+          type="text"
+          id="brand"
+          name="brand"
+          placeholder="Your Brand"
+          required
+          class="threat-input"
+        >
+
+      </div>
+
+
+      <!-- EMAIL -->
+
+      <div class="threat-field">
+
+        <div class="threat-field-header">
+
+          <span class="threat-number">03</span>
+
+          <label for="email">
+            EMAIL
+          </label>
+
+        </div>
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@gmail.com"
+          required
+          autocomplete="email"
+          class="threat-input"
+        >
+
+      </div>
+
+
+      <!-- CHOOSE MOVE -->
+
+      <div class="threat-field">
+
+        <div class="threat-field-header">
+
+          <span class="threat-number">04</span>
+
+          <label id="moveLabel">
+            CHOOSE YOUR MOVE
+          </label>
+
+        </div>
+
+        <div class="move-grid" role="group" aria-labelledby="moveLabel">
+
+          <!-- CONNECT NOW -->
+
+          <button
+            type="button"
+            class="move-card"
+            data-value="Connect Now"
+            aria-pressed="false"
+          >
+
+            <div class="move-card-top">
+
+              <span class="move-card-num">
+                01A
+              </span>
+
+              <svg
+                class="move-card-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M13 10V3L4 14h7v7l9-11h-7z"
+                />
+              </svg>
+
+            </div>
+
+            <div class="move-card-bottom">
+
+              <h3>CONNECT NOW</h3>
+
+              <p>I'm ready to move</p>
+
+            </div>
+
+          </button>
+
+
+          <!-- DISCUSS FIRST -->
+
+          <button
+            type="button"
+            class="move-card"
+            data-value="Discuss First"
+            aria-pressed="false"
+          >
+
+            <div class="move-card-top">
+
+              <span class="move-card-num">
+                01B
+              </span>
+
+              <svg
+                class="move-card-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+                />
+              </svg>
+
+            </div>
+
+            <div class="move-card-bottom">
+
+              <h3>DISCUSS FIRST</h3>
+
+              <p>I have questions</p>
+
+            </div>
+
+          </button>
+
+        </div>
+
+        <input
+          type="hidden"
+          id="proceed"
+          name="proceed"
+        >
+
+        <p id="moveError" class="move-error" role="alert">
+          PLEASE SELECT A MOVE TO PROCEED.
+        </p>
+
+      </div>
+
+
+      <!-- SUBMIT BUTTON -->
+
+      <button type="submit" class="ib-submit">
+
+        TRANSMIT BRIEF
+
+        <span>→</span>
+
+      </button>
+
+      <p id="formError" class="form-error" role="alert"></p>
+
+    </form>
+
+
+    <!-- THANK YOU STATE -->
+
+    <div
+      id="thankYouMsg"
+      class="ib-thanks"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+
+    <!-- BACK BUTTON -->
+
+    <a
+      href="index.html"
+      class="ib-back-btn"
+      id="mainMenuBtn"
+    >
+      BACK TO MAIN MENU
+    </a>
+
+  </div>
+
+
+  <p class="ib-footnote">
+    INTELINK — FIND YOUR INTELLIGENT SIDE
+  </p>
+
+</section>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+
+/* SUPABASE CONFIGURATION */
+
+const SUPABASE_URL =
+  'https://adpmfcpdnpazidkpvhkm.supabase.co';
+
+const SUPABASE_KEY =
+  'sb_publishable_EdiJPmvtlrOBDg4jtBS9ig_kKwaUfwf';
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+
+/* FORM ELEMENTS */
+
+const campaignForm =
+  document.getElementById('campaignForm');
+
+const thankYouMsg =
+  document.getElementById('thankYouMsg');
+
+const mainMenuBtn =
+  document.getElementById('mainMenuBtn');
+
+const submitBtn =
+  campaignForm.querySelector('.ib-submit');
+
+const firstNameInput =
+  document.getElementById('first_name');
+
+const proceedInput =
+  document.getElementById('proceed');
+
+const choices =
+  document.querySelectorAll('.move-card');
+
+const moveError =
+  document.getElementById('moveError');
+
+const formError =
+  document.getElementById('formError');
+
+
+/* MOVE SELECTION */
+
+choices.forEach((choice) => {
+
+  choice.addEventListener('click', () => {
+
+    choices.forEach((card) => {
+
+      card.classList.remove('selected');
+
+      card.setAttribute(
+        'aria-pressed',
+        'false'
+      );
+
+    });
+
+    choice.classList.add('selected');
+
+    choice.setAttribute(
+      'aria-pressed',
+      'true'
+    );
+
+    proceedInput.value =
+      choice.getAttribute('data-value');
+
+    moveError.classList.remove('show');
+
+  });
+
+});
+
+
+/* THANK YOU CONTENT */
+
+function buildThankYou(name, proceed) {
+
+  const wrapper = document.createElement('div');
+
+  const icon = document.createElement('div');
+  icon.className = 'ib-thanks-icon';
+
+  const heading = document.createElement('h3');
+
+  const description = document.createElement('p');
+
+  if (proceed === 'Connect Now') {
+
+    icon.textContent = '⚡';
+
+    heading.textContent =
+      `Signal locked, ${name}.`;
+
+    description.textContent =
+      "Your request has reached INTELINK. " +
+      "You're ready to move, and we're ready to hear your vision. " +
+      "Expect an email within 48 hours. " +
+      "This is where greatness begins.";
+
+  }
+
+  else if (proceed === 'Discuss First') {
+
+    icon.textContent = '◈';
+
+    heading.textContent =
+      `Let's talk, ${name}.`;
+
+    description.textContent =
+      "Great campaigns start with the right conversation. " +
+      "Your questions are welcome, and there's no pressure to commit. " +
+      "We'll reach out within 48 hours and take it from there.";
+
+  }
+
+  wrapper.append(icon, heading, description);
+
+  return wrapper;
+
+}
+
+
+/* FORM SUBMISSION */
+
+campaignForm.addEventListener(
+  'submit',
+  async function(event) {
+
+    event.preventDefault();
+
+    formError.textContent = '';
+
+    if (!campaignForm.checkValidity()) {
+
+      campaignForm.reportValidity();
+
+      return;
+
+    }
+
+    if (!proceedInput.value) {
+
+      moveError.classList.add('show');
+
+      document.querySelector('.move-grid')
+        .scrollIntoView({
+          behavior: 'smooth',
+          block: 'center'
+        });
+
+      return;
+
+    }
+
+    const name =
+      firstNameInput.value.trim();
+
+    const proceed =
+      proceedInput.value;
+
+    submitBtn.disabled = true;
+
+    submitBtn.innerHTML =
+      'TRANSMITTING...';
+
+    try {
+
+      const response = await fetch(
+        campaignForm.action,
+        {
+          method: 'POST',
+          body: new FormData(campaignForm),
+          headers: {
+            Accept: 'application/json'
+          }
+        }
+      );
+
+      if (!response.ok) {
+
+        throw new Error(
+          'Submission failed'
+        );
+
+      }
+const { data: spotsLeft, error: spotsError } =
+  await supabaseClient.rpc('claim_intake_spot');
+
+if (spotsError) {
+  console.error('Email sent, but spot count did not update:', spotsError);
+} else {
+  console.log('Spots remaining:', spotsLeft);
+}
+      thankYouMsg.replaceChildren(
+        buildThankYou(name, proceed)
+      );
+
+      campaignForm.style.display = 'none';
+
+      thankYouMsg.classList.add('show');
+
+      mainMenuBtn.style.display = 'inline-flex';
+
+      thankYouMsg.scrollIntoView({
+        behavior: 'smooth',
+        block: 'center'
+      });
+
+    }
+
+    catch (error) {
+
+      formError.textContent =
+        'Transmission failed. Please try again or email intelinksmedia@gmail.com.';
+
+    }
+
+    finally {
+
+      submitBtn.disabled = false;
+
+      submitBtn.innerHTML =
+        'TRANSMIT BRIEF <span>→</span>';
+
+    }
+
+  }
+);
+
+</script>
+
+</body>
+</html>
