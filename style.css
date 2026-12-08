@@ -7,7 +7,7 @@
 
 @font-face {
   font-family: 'b';
-  src: url('ben/kiona.ttf') format('truetype');
+  src: url('./kiona.ttf') format('truetype');
 }
 
 body {
